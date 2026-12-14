@@ -10,11 +10,18 @@
 #   mission_statement: Optional description; rendered when non-empty.
 #   charter_link:     Optional URL to the group's charter.
 #   label:            Optional label metadata (accepted by the generator).
+#   website:          Optional resource for the group's website.
+#   resources:        Optional list of additional resources.
 #   leadership:       Optional list of people leading the group.
 #   members:          Optional list of current members.
 #   emeritus:         Optional list of emeritus members.
 #   meetings:         Optional list of meeting details.
 #   contact:          Optional contact information.
+#
+# Each website or resource supports:
+#   name:        Link text; defaults to "Website" for website or the URL for resources.
+#   url:         Resource URL; required to display the website as a link.
+#   description: Optional description displayed alongside the link.
 #
 # Person entries in leadership, members, emeritus, and contact.liaison support:
 #   name:    Person's display name (required).
@@ -49,6 +56,10 @@
 tab:
   - name: End User Technical Advisory Board
     dir: "/"
+    website:
+      name: End User Technical Advisory Board Page
+      url: https://endusers.cncf.io/community/technical-advisory-board/
+    resources: []
     mission_statement: >
       The CNCF End User Technical Advisory Board (TAB) acts as a vital voice of
       end users within the CNCF community. It plays a key role in advancing topics
@@ -56,13 +67,6 @@ tab:
       projects, and raising awareness about the needs and perspectives of end users
       in the cloud native ecosystem.
     leadership:
-      - name: Ricardo Rocha
-        github: rochaporto
-        slack: ""
-        company: CERN
-        role: Chair
-        seat: At-large Seat
-        term: {}
       - name: Joseph Sandoval
         github: jrsapi
         slack: ""
@@ -164,6 +168,10 @@ tab:
 user_groups:
   - name: Public Sector User Group
     dir: public-sector
+    website:
+      name: Public Sector User Group LFX Page
+      url: https://app.lfx.dev/foundation/groups/10ab38a8-b18e-4df4-ba02-40d299392d1f
+    resources: []
     mission_statement: >
       The CNCF Public Sector User Group aims to serve as a hub for discussing and
       advancing cloud computing within the public sector, utilizing cloud native
@@ -176,14 +184,14 @@ user_groups:
         github: wcrum
         slack: "William Crum"
         company: "Defense Unicorns"
-        role: Co-Chair
+        role: Chair
         seat: ""
         term: {}
       - name: Daniel Moch
         github: djmoch
         slack: "djmoch"
         company: "Lockheed Martin"
-        role: Co-Chair
+        role: Chair
         seat: ""
         term: {}
     members: []
@@ -197,6 +205,10 @@ user_groups:
       slack_channel: ug-public-sector
   - name: Telecom User Group
     dir: telecom
+    website:
+      name: Telecom User Group LFX Page
+      url: https://app.lfx.dev/foundation/groups/10b510ab-2c5b-488a-ad9d-d136c01a2fb2
+    resources: []
     mission_statement: >
       The CNCF Telecom User Group represents the architectural and operational
       requirements of telecom networks and cloud native telecom applications.
@@ -209,14 +221,14 @@ user_groups:
         github: rgstori
         slack: ""
         company: Vodafone
-        role: Proposed Co-Chair
+        role: Chair
         seat: ""
         term: {}
       - name: Gergely Csatari
         github: CsatariGergely
         slack: ""
         company: Nokia
-        role: Proposed Co-Chair
+        role: Chair
         seat: ""
         term: {}
     members: []
@@ -228,6 +240,10 @@ user_groups:
       mailing_list: telecom-user-group@lists.cncf.io
   - name: Platform Engineering User Group
     dir: platform-engineering
+    website:
+      name: Platform Engineering User Group LFX Page
+      url: https://app.lfx.dev/foundation/groups/7938720d-c1dd-464b-b259-23b0c008a4ca
+    resources: []
     mission_statement: >
       The CNCF Platform Engineering User Group brings together practitioners,
       platform consumers, developers, maintainers, and providers to share
@@ -239,21 +255,21 @@ user_groups:
         github: ""
         slack: ""
         company: ""
-        role: Proposed Co-Chair
+        role: Chair
         seat: ""
         term: {}
       - name: Chris Plank
         github: ""
         slack: ""
         company: ""
-        role: Proposed Co-Chair
+        role: Chair
         seat: ""
         term: {}
       - name: Atul Sharma
         github: ""
         slack: ""
         company: ""
-        role: Proposed Co-Chair
+        role: Chair
         seat: ""
         term: {}
     members: []
@@ -262,6 +278,10 @@ user_groups:
     contact: {}
   - name: Research User Group
     dir: research
+    website:
+      name: 
+      url: https://app.lfx.dev/foundation/groups/67303e7c-13be-420c-aaf4-8374fc400573
+    resources: []
     mission_statement: >
       The CNCF Research User Group brings together research organisations and
       collaborations running cloud native technologies to address use cases
@@ -276,14 +296,14 @@ user_groups:
         github: carolili
         slack: ""
         company: EPFL
-        role: Proposed Co-Chair
+        role: Chair
         seat: ""
         term: {}
       - name: Satarupa Deb
         github: Satarupa22-SD
         slack: ""
         company: Independent
-        role: Proposed Co-Chair
+        role: Chair
         seat: ""
         term: {}
     members: []

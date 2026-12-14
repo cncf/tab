@@ -5,13 +5,15 @@ The CNCF Telecom User Group represents the architectural and operational require
 
 [Charter](https://github.com/cncf/tab/blob/main/user-groups/telecom/CHARTER.md)
 
+[Telecom User Group LFX Page](https://app.lfx.dev/foundation/groups/10b510ab-2c5b-488a-ad9d-d136c01a2fb2)
+
 
 ## Leadership
 
 | Name | GitHub | Company | Role | Seat |
 |------|--------|---------|------|------|
-| [Riccardo Gasparetto Stori](https://github.com/rgstori) | @rgstori | Vodafone | Proposed Co-Chair |  |
-| [Gergely Csatari](https://github.com/CsatariGergely) | @CsatariGergely | Nokia | Proposed Co-Chair |  |
+| [Riccardo Gasparetto Stori](https://github.com/rgstori) | @rgstori | Vodafone | Chair |  |
+| [Gergely Csatari](https://github.com/CsatariGergely) | @CsatariGergely | Nokia | Chair |  |
 
 
 

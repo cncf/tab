@@ -3,15 +3,17 @@
 The CNCF Research User Group brings together research organisations and collaborations running cloud native technologies to address use cases that differ from enterprise workloads, including scientific batch and HPC/AI workloads, scientific workflows, interactive compute environments, accelerators and big data, and federated infrastructure across multiple institutes. It shares best practices suited to small teams and research groups and provides a structured channel for feedback to CNCF projects.
 
 
-[Charter](CHARTER.md)
+[Charter](https://github.com/cncf/research-user-group/pull/42)
+
+[Website](https://app.lfx.dev/foundation/groups/67303e7c-13be-420c-aaf4-8374fc400573)
 
 
 ## Leadership
 
 | Name | GitHub | Company | Role | Seat |
 |------|--------|---------|------|------|
-| [Carolina Lindqvist](https://github.com/carolili) | @carolili | EPFL | Proposed Co-Chair |  |
-| [Satarupa Deb](https://github.com/Satarupa22-SD) | @Satarupa22-SD | Independent | Proposed Co-Chair |  |
+| [Carolina Lindqvist](https://github.com/carolili) | @carolili | EPFL | Chair |  |
+| [Satarupa Deb](https://github.com/Satarupa22-SD) | @Satarupa22-SD | Independent | Chair |  |
 
 
 
