@@ -3,12 +3,13 @@
 The CNCF End User Technical Advisory Board (TAB) acts as a vital voice of end users within the CNCF community. It plays a key role in advancing topics of concern to end users, enhancing visibility into end user adoption of CNCF projects, and raising awareness about the needs and perspectives of end users in the cloud native ecosystem.
 
 
+[End User Technical Advisory Board Page](https://endusers.cncf.io/community/technical-advisory-board/)
+
 
 ## Leadership
 
 | Name | GitHub | Company | Role | Seat |
 |------|--------|---------|------|------|
-| [Ricardo Rocha](https://github.com/rochaporto) | @rochaporto | CERN | Chair | At-large Seat |
 | [Joseph Sandoval](https://github.com/jrsapi) | @jrsapi | Adobe Inc | Vice Chair | Silver Member Seat |
 | [Kenta Tada](https://github.com/KentaTada) | @KentaTada | Toyota | APAC Chair | Silver Member Seat |
 

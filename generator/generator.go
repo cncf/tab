@@ -3,12 +3,13 @@ package main
 import (
 	"bytes"
 	"fmt"
-	"gopkg.in/yaml.v2"
 	"log"
 	"os"
 	"path/filepath"
 	"strings"
 	"text/template"
+
+	"gopkg.in/yaml.v2"
 )
 
 const (
@@ -49,6 +50,13 @@ type Meeting struct {
 	MeetingNotesURL string `yaml:"meeting_notes_url,omitempty"`
 }
 
+// Resource describes a link associated with a group.
+type Resource struct {
+	Name        string `yaml:"name"`
+	URL         string `yaml:"url"`
+	Description string `yaml:"description,omitempty"`
+}
+
 // Contact holds contact information.
 type Contact struct {
 	Slack        string       `yaml:"slack,omitempty"`
@@ -60,16 +68,18 @@ type Contact struct {
 
 // Group represents a TAB group or User Group.
 type Group struct {
-	Dir              string    `yaml:"dir"`
-	Name             string    `yaml:"name"`
-	Leadership       []Person  `yaml:"leadership,omitempty"`
-	Members          []Person  `yaml:"members,omitempty"`
-	Emeritus         []Person  `yaml:"emeritus,omitempty"`
-	MissionStatement string    `yaml:"mission_statement,omitempty"`
-	Meetings         []Meeting `yaml:"meetings,omitempty"`
-	Contact          Contact   `yaml:"contact,omitempty"`
-	CharterLink      string    `yaml:"charter_link,omitempty"`
-	Label            string    `yaml:"label,omitempty"`
+	Dir              string     `yaml:"dir"`
+	Name             string     `yaml:"name"`
+	Leadership       []Person   `yaml:"leadership,omitempty"`
+	Members          []Person   `yaml:"members,omitempty"`
+	Emeritus         []Person   `yaml:"emeritus,omitempty"`
+	MissionStatement string     `yaml:"mission_statement,omitempty"`
+	Meetings         []Meeting  `yaml:"meetings,omitempty"`
+	Contact          Contact    `yaml:"contact,omitempty"`
+	CharterLink      string     `yaml:"charter_link,omitempty"`
+	Label            string     `yaml:"label,omitempty"`
+	Website          Resource   `yaml:"website,omitempty"`
+	Resources        []Resource `yaml:"resources,omitempty"`
 }
 
 // Config is the top-level governance configuration.

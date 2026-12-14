@@ -5,13 +5,15 @@ The CNCF Public Sector User Group aims to serve as a hub for discussing and adva
 
 [Charter](https://github.com/cncf/public-sector-user-group/blob/main/charter.md)
 
+[Public Sector User Group LFX Page](https://app.lfx.dev/foundation/groups/10ab38a8-b18e-4df4-ba02-40d299392d1f)
+
 
 ## Leadership
 
 | Name | GitHub | Company | Role | Seat |
 |------|--------|---------|------|------|
-| [Will Crum](https://github.com/wcrum) | @wcrum | Defense Unicorns | Co-Chair |  |
-| [Daniel Moch](https://github.com/djmoch) | @djmoch | Lockheed Martin | Co-Chair |  |
+| [Will Crum](https://github.com/wcrum) | @wcrum | Defense Unicorns | Chair |  |
+| [Daniel Moch](https://github.com/djmoch) | @djmoch | Lockheed Martin | Chair |  |
 
 
 
