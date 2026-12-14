@@ -193,6 +193,70 @@ tab:
 	}
 }
 
+func TestResourceParsingAndRendering(t *testing.T) {
+	yamlData := `
+tab:
+  - name: TAB group
+    website:
+      name: Group site
+      url: https://example.com
+      description: Home page
+    resources:
+      - name: Guide
+        url: https://example.com/guide
+        description: Getting started
+      - name: Notes
+        url: https://example.com/notes
+user_groups:
+  - name: User group
+    website:
+      url: https://example.org
+    resources:
+      - url: https://example.org/docs
+      - name: Offline resource
+`
+	var config Config
+	if err := yaml.Unmarshal([]byte(yamlData), &config); err != nil {
+		t.Fatalf("failed to parse YAML: %v", err)
+	}
+	tmpl := loadTemplate("group_readme.tmpl", template.FuncMap{
+		"githubLink": func(p Person) string { return p.Name },
+	})
+	tests := []struct {
+		group Group
+		want  []string
+	}{
+		{config.TAB[0], []string{
+			"[Group site](https://example.com) — Home page",
+			"## Resources",
+			"* [Guide](https://example.com/guide) — Getting started",
+			"* [Notes](https://example.com/notes)",
+		}},
+		{config.UserGroups[0], []string{
+			"[Website](https://example.org)",
+			"* [https://example.org/docs](https://example.org/docs)",
+			"* Offline resource",
+		}},
+	}
+	for _, tt := range tests {
+		t.Run(tt.group.Name, func(t *testing.T) {
+			path := filepath.Join(t.TempDir(), "README.md")
+			if err := writeTemplate(tmpl, TemplateData{Group: tt.group}, path); err != nil {
+				t.Fatal(err)
+			}
+			content, err := os.ReadFile(path)
+			if err != nil {
+				t.Fatal(err)
+			}
+			for _, want := range tt.want {
+				if !strings.Contains(string(content), want) {
+					t.Errorf("output missing %q:\n%s", want, content)
+				}
+			}
+		})
+	}
+}
+
 func TestConfigParsing_EmptyFields(t *testing.T) {
 	yamlData := `
 tab:
@@ -635,11 +699,15 @@ func TestRealTemplate_MinimalGroup(t *testing.T) {
 	if strings.Contains(content, "## Emeritus") {
 		t.Error("should not render Emeritus section when empty")
 	}
+	if strings.Contains(content, "## Resources") || strings.Contains(content, "[Website]") {
+		t.Error("should not render website or resources when empty")
+	}
 
 	emptyOptionalFields := td
 	emptyOptionalFields.Members = []Person{}
 	emptyOptionalFields.Emeritus = []Person{}
 	emptyOptionalFields.Meetings = []Meeting{}
+	emptyOptionalFields.Resources = []Resource{}
 	emptyOptionalFields.Contact = Contact{}
 
 	emptyOut := filepath.Join(dir, "README-empty-fields.md")

@@ -3,6 +3,8 @@
 {{ if .MissionStatement }}{{ .MissionStatement }}{{ end }}
 {{ if .CharterLink }}
 [Charter]({{ .CharterLink }})
+{{ end }}{{ if .Website.URL }}
+[{{ if .Website.Name }}{{ .Website.Name }}{{ else }}Website{{ end }}]({{ .Website.URL }}){{ if .Website.Description }} — {{ .Website.Description }}{{ end }}
 {{ end }}
 {{ if .Leadership }}
 ## Leadership
@@ -58,5 +60,11 @@
 * {{ .Description }}{{ if .MeetingURL }} — [Join]({{ .MeetingURL }}){{ end }}
 {{ if .MeetingNotesURL }}  * [Meeting Notes]({{ .MeetingNotesURL }}){{ end }}
 {{ if .RecordingsURL }}  * [Recordings]({{ .RecordingsURL }}){{ end }}
+{{ end -}}
+{{ end }}{{ if .Resources }}
+## Resources
+
+{{ range .Resources -}}
+* {{ if .URL }}[{{ if .Name }}{{ .Name }}{{ else }}{{ .URL }}{{ end }}]({{ .URL }}){{ else }}{{ .Name }}{{ end }}{{ if .Description }} — {{ .Description }}{{ end }}
 {{ end -}}
 {{ end }}
