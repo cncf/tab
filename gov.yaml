@@ -252,23 +252,23 @@ user_groups:
     charter_link: "https://github.com/cncf/tab/blob/main/user-groups/platform-engineering/CHARTER.md"
     leadership:
       - name: Colin Griffin
-        github: ""
+        github: krumware
         slack: ""
-        company: ""
+        company: Krumware
         role: Chair
         seat: ""
         term: {}
       - name: Chris Plank
-        github: ""
+        github: ChrisPlank
         slack: ""
-        company: ""
+        company: NatWest
         role: Chair
         seat: ""
         term: {}
       - name: Atul Sharma
-        github: ""
+        github: techmaharaj
         slack: ""
-        company: ""
+        company: Improving
         role: Chair
         seat: ""
         term: {}

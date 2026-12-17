@@ -12,9 +12,9 @@ The CNCF Platform Engineering User Group brings together practitioners, platform
 
 | Name | GitHub | Company | Role | Seat |
 |------|--------|---------|------|------|
-| Colin Griffin | - |  | Chair |  |
-| Chris Plank | - |  | Chair |  |
-| Atul Sharma | - |  | Chair |  |
+| [Colin Griffin](https://github.com/krumware) | @krumware | Krumware | Chair |  |
+| [Chris Plank](https://github.com/ChrisPlank) | @ChrisPlank | NatWest | Chair |  |
+| [Atul Sharma](https://github.com/techmaharaj) | @techmaharaj | Improving | Chair |  |
 
 
 
