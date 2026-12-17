@@ -3,7 +3,7 @@
 The CNCF Public Sector User Group aims to serve as a hub for discussing and advancing cloud computing within the public sector, utilizing cloud native technologies. This includes enumerating current practices and identifying gaps. The group also directs efforts to improve public sector workflows relevant to the cloud computing ecosystem.
 
 
-[Charter](https://github.com/cncf/public-sector-user-group/blob/main/charter.md)
+[Charter](https://github.com/cncf/tab/blob/main/user-groups/public-sector/CHARTER.md)
 
 [Public Sector User Group LFX Page](https://app.lfx.dev/foundation/groups/10ab38a8-b18e-4df4-ba02-40d299392d1f)
 
