@@ -178,7 +178,7 @@ user_groups:
       technologies. This includes enumerating current practices and identifying
       gaps. The group also directs efforts to improve public sector workflows
       relevant to the cloud computing ecosystem.
-    charter_link: "https://github.com/cncf/public-sector-user-group/blob/main/charter.md"
+    charter_link: "https://github.com/cncf/tab/blob/main/user-groups/public-sector/CHARTER.md"
     leadership:
       - name: Will Crum
         github: wcrum
@@ -249,7 +249,7 @@ user_groups:
       platform consumers, developers, maintainers, and providers to share
       knowledge and advance the practice of building and operating cloud native
       platforms.
-    charter_link: "https://github.com/Cloud-Native-Platform-Engineering/cnpe-community/tree/main/platforms-wg/charter"
+    charter_link: "https://github.com/cncf/tab/blob/main/user-groups/platform-engineering/CHARTER.md"
     leadership:
       - name: Colin Griffin
         github: ""
@@ -290,7 +290,7 @@ user_groups:
       accelerators and big data, and federated infrastructure across multiple
       institutes. It shares best practices suited to small teams and research
       groups and provides a structured channel for feedback to CNCF projects.
-    charter_link: "https://github.com/cncf/research-user-group/pull/42"
+    charter_link: "https://github.com/cncf/tab/blob/main/user-groups/research/CHARTER.md"
     leadership:
       - name: Carolina Lindqvist
         github: carolili
