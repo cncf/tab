@@ -5,7 +5,7 @@ The CNCF Public Sector User Group aims to serve as a hub for discussing and adva
 
 [Charter](https://github.com/cncf/tab/blob/main/user-groups/public-sector/CHARTER.md)
 
-[Public Sector User Group LFX Page](https://app.lfx.dev/foundation/groups/10ab38a8-b18e-4df4-ba02-40d299392d1f)
+[Public Sector User Group LFX Page](https://app.lfx.dev/foundation/groups/4ee84691-7c89-4bbe-991d-0fff2702a0e1)
 
 
 ## Leadership
