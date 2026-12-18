@@ -24,9 +24,17 @@ jobs:
         working-directory: generator
         run: go run .
 
+      - name: Mint GitHub App token
+        id: pr_bot_token
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          app-id: ${{ vars.PR_BOT_APP_ID }}
+          private-key: ${{ secrets.PR_BOT_PRIVATE_KEY }}
+
       - name: Create generated-files pull request
         uses: peter-evans/create-pull-request@v7
         with:
+          token: ${{ steps.pr_bot_token.outputs.token }}
           author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
           branch: chore/regenerate-governance-files
           commit-message: "chore: regenerate governance files"
